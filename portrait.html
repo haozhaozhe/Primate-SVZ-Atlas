@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brain Anatomy · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./atlas.js"></script>
+  <script type="module" src="./modules.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html" aria-current="page">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section id="portrait">
+      <div class="workspace-title"><div><p class="eyebrow">NEUROANATOMY</p><h1>Lateral Ventricles and SVZ</h1><p>Schematic coronal section of the primate forebrain</p></div></div>
+      <div class="panel anatomy-layout">
+        <figure class="svz-plate" data-region="svz">
+          <svg viewBox="0 0 640 420" role="img" aria-labelledby="plate-title plate-desc">
+            <title id="plate-title">Schematic of the lateral ventricles and subventricular zone</title>
+            <desc id="plate-desc">Simplified coronal section of the forebrain. Blue shapes represent the paired lateral ventricles. Cyan lines trace the approximate location of the subventricular zone next to their lateral walls.</desc>
+            <path d="M320 84C282 44 227 45 172 64C103 87 69 137 70 204C70 288 124 346 206 349C260 349 289 326 320 318C351 326 380 349 434 349C516 346 570 288 570 204C571 137 537 87 468 64C413 45 358 44 320 84Z" fill="#314c75" stroke="#96b3d8" stroke-width="2.5"/>
+            <path d="M320 114C281 76 209 77 161 104C111 130 99 176 102 221C109 281 146 316 200 321C247 325 279 303 320 291C361 303 393 325 440 321C494 316 531 281 538 221C541 176 529 130 479 104C431 77 359 76 320 114Z" fill="#243b5f" stroke="#577398" stroke-width="2"/>
+            <path d="M320 85V151M320 245V316M89 167Q111 158 129 139M104 253Q133 255 148 280M140 95Q157 102 165 114M551 167Q529 158 511 139M536 253Q507 255 492 280M500 95Q483 102 475 114" fill="none" stroke="#9bb6db" stroke-opacity=".62" stroke-width="2"/>
+            <g class="ventricle" fill="#83a9e3" stroke="#bcd4f6" stroke-width="2">
+              <path d="M306 173Q276 144 238 154Q250 172 253 195Q256 220 278 237Q278 211 289 194Z"/>
+              <path d="M334 173Q364 144 402 154Q390 172 387 195Q384 220 362 237Q362 211 351 194Z"/>
+            </g>
+            <g class="svz" fill="none" stroke="#67e8de" stroke-width="8" stroke-linecap="round">
+              <path d="M230 160Q244 178 246 198Q249 222 267 238"/>
+              <path d="M410 160Q396 178 394 198Q391 222 373 238"/>
+            </g>
+            <path d="M254 208L188 238H131M371 174L438 133H514" fill="none" stroke="#d7e5fa" stroke-width="1.5"/>
+            <text x="129" y="257" fill="#82f3e7" font-size="16" text-anchor="end">SVZ</text>
+            <text x="506" y="120" fill="#d7e5fa" font-size="16" text-anchor="end">Lateral Ventricles</text>
+          </svg>
+          <figcaption>Simplified anatomy schematic · not to scale</figcaption>
+        </figure>
+        <div>
+          <h2>Study Region</h2>
+          <div class="actions anatomy-controls" role="group" aria-label="Highlight a structure">
+            <button type="button" data-anatomy="svz" aria-pressed="true">Subventricular Zone (SVZ)</button>
+            <button type="button" data-anatomy="ventricle" aria-pressed="false">Lateral Ventricles</button>
+          </div>
+          <p id="anatomy-detail" aria-live="polite">The subventricular zone lies next to the wall of the lateral ventricle. Cyan highlights its approximate position along the lateral wall.</p>
+          <p><a href="https://pubmed.ncbi.nlm.nih.gov/19350672/">Macaque SVZ Anatomy Study ↗</a></p>
+        </div>
+      </div>
+      <div class="panel"><h2>Brain Regions in the Current Dataset</h2><div id="anatomy"></div></div>
+    </section>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>

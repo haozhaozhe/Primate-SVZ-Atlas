@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data Viewer · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./atlas.js"></script>
+  <script type="module" src="./modules.js"></script>
+</head>
+<body class="viewer-page">
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html" aria-current="page">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section id="explore">
+      <div class="workspace-title">
+        <div><p class="eyebrow">SINGLE-CELL TRANSCRIPTOMICS</p><h1>Single-Cell Atlas Viewer</h1><p id="viewer-dataset">Loading atlas…</p></div>
+        <div class="workspace-count"><strong id="viewer-count">—</strong><span id="viewer-count-label">Plotted nuclei</span></div>
+      </div>
+      <div class="explorer">
+        <aside>
+          <h2>Filters and Colors</h2>
+          <label for="viewer-atlas">Atlas dataset</label><select id="viewer-atlas"></select>
+          <label for="age" id="stage-label">Secondary annotation</label><select id="age"><option value="">All</option></select>
+          <label for="cluster" id="group-label">Cell clusters</label><select id="cluster"><option value="">All</option></select>
+          <label for="gene">Color by</label><select id="gene"><option value="">Cell clusters</option></select>
+          <label for="viewer-feature">Gene expression panel</label><input id="viewer-feature" list="gene-options" placeholder="Enter a gene symbol">
+          <label for="color-mode">Annotation colors</label><select id="color-mode"><option value="2">Cell clusters</option><option value="3">Secondary annotation</option></select>
+          <h3 id="legend-label">Color Legend</h3><div id="legend" aria-labelledby="legend-label"></div>
+          <button id="reset" type="button">Reset Filters and View</button>
+        </aside>
+        <div class="chart">
+          <div class="chart-head"><div><h2>UMAP Embedding</h2><p id="status" role="status">Loading cells…</p></div></div>
+          <div class="viewer-toolbar" role="group" aria-label="Plot controls">
+            <button type="button" data-mode="pan" aria-pressed="true">Pan</button>
+            <button id="box-mode" type="button" data-mode="box" aria-pressed="false">Box Select</button>
+            <button type="button" data-mode="lasso" aria-pressed="false">Lasso</button>
+            <span class="toolbar-divider" aria-hidden="true"></span>
+            <button id="out" aria-label="Zoom out" type="button">−</button><button id="in" aria-label="Zoom in" type="button">+</button>
+            <button id="fit-view" type="button">Reset View</button><button id="clear-box" type="button" disabled>Clear Selection</button>
+          </div>
+          <div class="plot-pair">
+            <figure><figcaption><span class="figure-letter">A</span><strong>Cell Annotations</strong></figcaption><canvas id="plot" aria-label="Cell annotation UMAP"></canvas><small>UMAP 1 / UMAP 2</small></figure>
+            <figure><figcaption><span class="figure-letter">B</span><strong>Gene Expression</strong></figcaption><canvas id="feature-plot" aria-label="Gene expression UMAP"></canvas><small id="feature-status"></small></figure>
+          </div>
+          <output id="detail">Hover to inspect a point. Click to pin its details.</output>
+          <div id="selection-summary" class="selection-summary" aria-live="polite"></div>
+          <div class="actions"><button id="plot-download" type="button">Download Panel A PNG</button><button id="feature-download" type="button">Download Panel B PNG</button><button id="cell-download" type="button">Download Cells as CSV</button><a id="open-composition" href="./composition.html">View Cell Composition →</a></div>
+        </div>
+      </div>
+    <datalist id="gene-options"></datalist></section>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>

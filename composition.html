@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./atlas.js"></script>
+  <script type="module" src="./modules.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html" aria-current="page">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section id="composition"><h2>Cell Composition and Expression</h2><div class="panel">
+      <p>Percentages are calculated from the current selection.</p>
+      <div class="actions"><label><span id="stage-label">Secondary annotation</span><select id="age"><option value="">All</option></select></label><label><span id="group-label">Cell clusters</span><select id="cluster"><option value="">All</option></select></label><button id="clear-composition-box" type="button" hidden>Clear viewer selection</button></div><div class="composition-grid"><div id="pie" role="img"></div><div id="composition-table" class="table-wrap"></div></div>
+      <label for="feature-search">Search genes</label><input id="feature-search" list="gene-options" placeholder="Enter a gene symbol"><datalist id="gene-options"></datalist>
+      <div id="violins" class="table-wrap"></div>
+    </div></section>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>

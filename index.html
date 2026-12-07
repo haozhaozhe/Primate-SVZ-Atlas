@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primate Brain Single-Cell Atlas · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./atlas.js"></script>
+</head>
+<body class="home-page">
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section class="hero neuroscience-hero">
+      <div class="home-hero-content"><p class="eyebrow">PRIMATE BRAIN · SINGLE-CELL ATLAS</p><h1 class="svz-title">Primate Brain Single-Cell Atlas</h1><p class="intro">Explore primate brain cell types, regional composition, and gene expression.</p></div>
+      <small class="hero-image-credit">Neural tissue · AI-generated scientific illustration</small>
+    </section>
+    <div class="home-dashboard">
+      <section class="home-explore" aria-labelledby="home-explore-title">
+        <h2 id="home-explore-title">Explore the Atlas</h2>
+        <div class="home-grid">
+          <a class="home-tile tile-brain" href="./portrait.html"><span class="tile-illustration" aria-hidden="true"></span><h3>Brain Anatomy</h3><span class="home-arrow" aria-hidden="true">↗</span></a>
+          <a class="home-tile tile-gene" href="./genes.html"><span class="tile-illustration" aria-hidden="true"></span><h3>Gene Analysis</h3><span class="home-arrow" aria-hidden="true">↗</span></a>
+          <a class="home-tile tile-composition" href="./composition.html"><span class="tile-illustration" aria-hidden="true"></span><h3>Cell Composition</h3><span class="home-arrow" aria-hidden="true">↗</span></a>
+          <a class="home-tile tile-data" href="./datasets.html"><span class="tile-illustration" aria-hidden="true"></span><h3>Datasets</h3><span class="home-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="home-atlas-preview" aria-labelledby="home-dataset-title">
+        <div class="home-preview-header"><div><p class="eyebrow" id="home-project"></p><h2 id="home-dataset-title">Loading atlas…</h2></div><span>UMAP Preview</span></div>
+        <figure class="home-preview dataset-preview"><div class="hero-art" aria-hidden="true"><canvas id="overview"></canvas></div><figcaption id="home-preview-caption">Static UMAP · Cell clusters</figcaption></figure>
+        <dl class="home-stats" aria-label="Atlas overview">
+          <div><dt id="home-cell-label">Source cell count</dt><dd id="home-cells">—</dd></div>
+          <div><dt>Cell clusters</dt><dd id="home-groups">—</dd></div>
+          <div id="home-stage-stat"><dt id="home-stage-label">Secondary annotation</dt><dd id="home-stages">—</dd></div>
+          <div><dt>Queryable genes</dt><dd id="home-genes">—</dd></div>
+        </dl>
+        <p class="home-data-status" id="home-data-status">Loading atlas details…</p>
+      </section>
+      </div>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>

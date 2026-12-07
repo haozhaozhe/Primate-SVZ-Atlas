@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470">
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#255579"/><stop offset="1" stop-color="#102442" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cortex" x2="0.8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#6b88b4"/><stop offset=".48" stop-color="#3b5f89"/><stop offset="1" stop-color="#213655"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#799abb" stroke-opacity=".14"/></pattern>
+    <g id="neuron" fill="none" stroke="currentColor" stroke-linecap="round">
+      <path d="M0 0Q-26 -21 -34 -55T-57 -92M-34 -55Q-59 -62 -75 -58M-23 -29Q-54 -29 -75 -43M0 0Q-17 19 -38 28T-81 48M-38 28Q-54 21 -70 25M-56 37Q-62 53 -60 65M0 0Q21 -14 28 -33T55 -64M28 -33Q45 -35 58 -27M40 -52Q35 -68 43 -81M0 0Q33 12 52 34T109 56M58 39Q75 29 92 31M81 51Q84 65 96 75" stroke-width="2"/>
+      <path d="M-9 -5Q-4 -14 7 -9Q17 -4 10 5Q4 14 -6 9Q-14 3 -9 -5Z" fill="currentColor"/><circle r="3" fill="#192d54"/>
+    </g>
+  </defs>
+  <ellipse cx="432" cy="210" rx="347" ry="226" fill="url(#halo)"/>
+  <path d="M80 48H716V423H80Z" fill="url(#grid)" opacity=".7"/>
+  <g opacity=".43"><use href="#neuron" transform="translate(113 92) scale(.8) rotate(-22)" color="#6bd7e0"/><use href="#neuron" transform="translate(643 112) scale(.78) rotate(34)" color="#78d3e0"/><use href="#neuron" transform="translate(138 335) scale(.76) rotate(28)" color="#a8a1e2"/><use href="#neuron" transform="translate(662 335) scale(.73) rotate(-39)" color="#7abfd9"/></g>
+  <g transform="translate(29 0)">
+    <path d="M239 157C257 101 312 77 371 80C417 72 470 86 510 106C572 133 608 171 601 216C597 250 575 271 550 281C561 316 527 341 493 334C485 357 491 377 511 396L479 401C462 383 449 359 450 332C426 325 398 316 377 306C339 309 299 301 270 285C234 279 209 255 198 220C190 194 207 169 239 157Z" fill="url(#cortex)" stroke="#9bb6db" stroke-width="2.1"/>
+    <path d="M550 281C523 273 497 283 481 301C470 318 474 328 493 334M481 305Q505 291 545 292M478 315Q509 300 550 302M480 325Q511 307 549 313M489 330Q518 317 541 324" fill="none" stroke="#9bb6db" stroke-opacity=".67" stroke-width="1.5"/>
+    <g fill="none" stroke="#b3c9e8" stroke-opacity=".57" stroke-width="1.8" stroke-linecap="round">
+      <path d="M221 188Q251 171 281 180T334 172Q352 153 387 159T440 141Q468 122 506 139Q534 152 571 153"/>
+      <path d="M241 155Q266 137 295 144T348 136Q375 114 408 125T462 115Q480 109 496 112"/>
+      <path d="M211 211Q242 217 266 202T318 195Q339 184 353 181M219 232Q249 244 275 230T333 229Q361 234 388 219T440 204Q470 202 496 182T562 177Q581 179 593 192"/>
+      <path d="M235 256Q266 256 293 249T343 250Q364 252 386 241T444 228Q465 226 483 213T531 205Q554 210 574 199"/>
+      <path d="M258 276Q284 271 312 265T362 271Q388 275 412 257T458 248Q486 249 513 228T573 219Q585 217 597 210"/>
+      <path d="M300 289Q333 280 362 291T416 284Q451 261 473 271T517 255Q541 240 576 244M391 302Q412 303 439 289T484 287"/>
+      <path d="M284 117Q300 124 317 116T350 106M395 91Q417 106 438 100M302 146Q317 154 311 167M337 195Q360 201 377 192M447 177Q482 159 514 170M571 261Q554 260 540 272"/>
+    </g>
+    <circle cx="402" cy="209" r="44" fill="none" stroke="#66e0e0" opacity=".21"/>
+    <circle cx="402" cy="209" r="36" fill="none" stroke="#7ee9e9" opacity=".74" stroke-dasharray="3 5"/>
+    <path d="M440 247l48 48h79" fill="none" stroke="#7ee9e9" stroke-opacity=".7" stroke-width="1.5"/><circle cx="567" cy="295" r="3" fill="#7ee9e9"/>
+  </g>
+</svg>

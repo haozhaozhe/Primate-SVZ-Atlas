@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datasets · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./atlas.js"></script>
+  <script type="module" src="./modules.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html" aria-current="page">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section id="datasets">
+      <h2>Datasets</h2>
+      <article class="dataset"><div><p class="eyebrow" id="project"></p><h3 id="dataset-name">Loading dataset…</h3><p id="summary"></p></div><div class="dataset-meta"><strong id="total">—</strong><span>Cells</span></div><a class="button secondary" href="./viewer.html">Open Atlas →</a></article>
+      <label for="dataset-search">Search datasets</label><input id="dataset-search" type="search" placeholder="Name, species, tissue, technology, or accession">
+      <div id="dataset-table" class="table-wrap"></div>
+    </section>
+    <section id="methods">
+      <h2>Data and Citation</h2>
+      <div class="dataset methods"><div><h3 id="citation-name"></h3><p id="method-text"></p><div id="citations"></div></div><a class="button secondary" id="download" download hidden>Download Atlas Data ↓</a></div>
+    </section>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>

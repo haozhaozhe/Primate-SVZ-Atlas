@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spatial Niches · Cortex Atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./spatial.js"></script>
+</head>
+<body class="viewer-page spatial-page">
+  <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html" aria-current="page">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
+  <main id="top">
+    <section id="explore" aria-labelledby="spatial-title">
+      <div class="workspace-title">
+        <div><p class="eyebrow">VISIUM HD · 16 µm</p><h1 id="spatial-title">SVZ Spatial Niches</h1><p>Browse niche annotations across tissue sections.</p></div>
+        <div class="workspace-count"><strong id="spatial-count">—</strong><span>Plotted bins</span></div>
+      </div>
+      <div class="explorer">
+        <aside>
+          <h2>Filters and Colors</h2>
+          <label for="spatial-section">Tissue section</label>
+          <select id="spatial-section"><option>husvz1</option><option>husvz2</option><option>husvz5</option><option>husvz6</option><option value="shz1">SHZ-1</option><option value="shz2">SHZ-2</option></select>
+          <h3 id="spatial-legend-label">Color Legend</h3>
+          <p class="spatial-note"><code id="spatial-field"></code></p>
+          <div id="spatial-legend" aria-labelledby="spatial-legend-label"></div>
+          <p class="spatial-note">Labels are specific to each section. Gray marks unannotated bins.</p>
+        </aside>
+        <section class="chart" aria-labelledby="spatial-heading">
+          <div class="chart-head"><div><h2 id="spatial-heading">Tissue Map</h2><p id="spatial-status" role="status">Loading tissue map…</p></div></div>
+          <div class="viewer-toolbar" role="group" aria-label="Map controls">
+            <button type="button" data-mode="pan" aria-pressed="true">Pan</button>
+            <button type="button" data-mode="box" aria-pressed="false" disabled>Box Select</button>
+            <button type="button" data-mode="lasso" aria-pressed="false" disabled>Lasso</button>
+            <span class="toolbar-divider" aria-hidden="true"></span>
+            <button type="button" id="spatial-out" aria-label="Zoom out">−</button>
+            <button type="button" id="spatial-in" aria-label="Zoom in">+</button>
+            <button type="button" id="spatial-reset">Reset View</button>
+            <button type="button" id="spatial-clear" disabled>Clear Selection</button>
+          </div>
+          <div class="plot-pair" data-mode="pan">
+            <figure><figcaption><strong>Niche Annotations</strong></figcaption><canvas id="spatial-map" role="img" aria-label="Spatial map of annotated tissue bins" aria-describedby="spatial-map-help"></canvas><small id="spatial-map-help">Drag to pan, draw a box, or trace a lasso depending on the active tool. Use the legend to highlight a niche.</small></figure>
+          </div>
+          <div id="spatial-selection" class="selection-summary spatial-selection" role="status">No selection.</div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer>Cortex Atlas · Single-Cell Atlas</footer>
+</body>
+</html>
