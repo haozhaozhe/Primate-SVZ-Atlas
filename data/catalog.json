@@ -1,0 +1,85 @@
+{
+  "datasets": [
+    {
+      "id": "hme-plot-label-5",
+      "species": "Primate",
+      "tissue": "Brain regions (source annotations)",
+      "platform": "",
+      "seqType": "snRNA-seq",
+      "name": "HME Primate Brain snRNA-seq",
+      "project": "HME · PLOT_LABEL_5",
+      "summary": "242,037 source nuclei · X_umap · 33 plot_label_5 clusters",
+      "methods": "The HME example uses an existing UMAP (X_umap), plot_label_5 cluster labels and colors, and the original Region codes. A fixed-seed sample of 24,000 of the 242,037 source nuclei covers all 33 clusters and nine region codes. Filters, composition plots, expression distributions, and CSV downloads use this sample. Expression values for 21 selected genes are raw counts from layers/counts. Exported data omit original cell barcodes, sample IDs, and donor fields. None of the Region codes in this dataset is explicitly labeled SVZ.",
+      "groupLabel": "plot_label_5 cluster",
+      "stageLabel": "Brain region",
+      "expressionLabel": "Raw counts",
+      "dataFile": "./data/hme-plot-label-5.json",
+      "regions": [
+        {
+          "name": "HME brain regions (source labels)",
+          "children": [
+            {
+              "name": "l46",
+              "stage": "l46"
+            },
+            {
+              "name": "lIT",
+              "stage": "lIT"
+            },
+            {
+              "name": "lV1",
+              "stage": "lV1"
+            },
+            {
+              "name": "laIC",
+              "stage": "laIC"
+            },
+            {
+              "name": "r35",
+              "stage": "r35"
+            },
+            {
+              "name": "rIC",
+              "stage": "rIC"
+            },
+            {
+              "name": "rIT",
+              "stage": "rIT"
+            },
+            {
+              "name": "rPFC",
+              "stage": "rPFC"
+            },
+            {
+              "name": "rV1",
+              "stage": "rV1"
+            }
+          ]
+        }
+      ],
+      "acknowledgements": "The HME example uses single-nucleus RNA sequencing data provided for this atlas.",
+      "links": []
+    },
+    {
+      "id": "fm-svz",
+      "species": "Primate",
+      "tissue": "Subventricular zone (SVZ)",
+      "seqType": "scRNA-seq and snRNA-seq",
+      "name": "FM SVZ Single-Cell and Single-Nucleus RNA-seq",
+      "project": "FM SVZ · LABEL_12_PLOT",
+      "summary": "45,627 observations · 32 cell labels · single-cell and single-nucleus RNA-seq",
+      "methods": "The FM SVZ atlas shows all 45,627 observations using the source X_umap and label_12_plot annotations and colors. Sequencing method is available as a filter (26,455 single cells and 19,172 nuclei). The expression panel shows raw counts from layers/counts for 21 selected genes.",
+      "groupLabel": "label_12_plot cell type",
+      "stageLabel": "Sequencing method",
+      "expressionLabel": "Raw counts",
+      "observationUnit": "cells and nuclei",
+      "dataFile": "./data/fm-svz.json",
+      "regions": [
+        {
+          "name": "Subventricular zone (SVZ)"
+        }
+      ],
+      "links": []
+    }
+  ]
+}
