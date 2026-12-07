@@ -187,7 +187,6 @@ async function load(id) {
   for (const button of tools) button.disabled = button.dataset.mode !== 'pan';
   highlighted = -1;
   legend.replaceChildren();
-  element('spatial-field').textContent = '';
   count.textContent = '—';
   status.textContent = 'Loading tissue map…';
   reset();
@@ -209,7 +208,6 @@ async function load(id) {
     if (missing.points.length) groups.push(missing);
     section = { groups, bounds, total: data.points.length };
     for (const button of tools) button.disabled = false;
-    element('spatial-field').textContent = data.field;
     count.textContent = data.points.length.toLocaleString('en');
     status.textContent = `${select.selectedOptions[0].textContent} · ${data.labels.length} niches`
       + (missing.points.length ? ` · ${missing.points.length.toLocaleString('en')} unannotated` : '');

@@ -366,7 +366,9 @@ try {
   const config = await loadJson('./data/catalog.json');
   catalogs = Array.isArray(config.datasets) ? config.datasets : [config];
   const requested = query.get('atlas');
-  catalog = catalogs.find(item => item.id === requested) || catalogs[0];
+  const defaultId = overview ? 'fm-svz' : (config.defaultDataset ?? 'fm-svz');
+  catalog = catalogs.find(item => item.id === (overview ? defaultId : requested))
+    || catalogs.find(item => item.id === defaultId) || catalogs[0];
   const atlas = await loadJson(catalog.dataFile);
   if (!atlas.cells?.length || !atlas.genes?.length) throw new Error('Empty atlas');
   const extents = atlas.cells.reduce(([minX, maxX, minY, maxY], [x, y]) =>

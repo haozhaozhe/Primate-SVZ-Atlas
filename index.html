@@ -5,14 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Primate Brain Single-Cell Atlas · Cortex Atlas</title>
   <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./atlas.js"></script>
 </head>
 <body class="home-page">
   <header><a class="brand" href="./index.html"><span>◉</span> Cortex Atlas</a><nav aria-label="Main navigation"><a href="./viewer.html">Data Viewer</a><a href="./portrait.html">Brain Anatomy</a><a href="./genes.html">Genes</a><a href="./composition.html">Composition</a><a href="./spatial.html">Spatial Niches</a><a href="./datasets.html">Datasets</a><a href="./team.html">Research Team</a><a href="./help.html">Help</a><a href="./contact.html">Contact</a></nav></header>
   <main id="top">
     <section class="hero neuroscience-hero">
       <div class="home-hero-content"><p class="eyebrow">PRIMATE BRAIN · SINGLE-CELL ATLAS</p><h1 class="svz-title">Primate Brain Single-Cell Atlas</h1><p class="intro">Explore primate brain cell types, regional composition, and gene expression.</p></div>
-      <small class="hero-image-credit">Neural tissue · AI-generated scientific illustration</small>
     </section>
     <div class="home-dashboard">
       <section class="home-explore" aria-labelledby="home-explore-title">
@@ -24,18 +22,29 @@
           <a class="home-tile tile-data" href="./datasets.html"><span class="tile-illustration" aria-hidden="true"></span><h3>Datasets</h3><span class="home-arrow" aria-hidden="true">↗</span></a>
         </div>
       </section>
+      <div class="home-previews">
       <section class="home-atlas-preview" aria-labelledby="home-dataset-title">
-        <div class="home-preview-header"><div><p class="eyebrow" id="home-project"></p><h2 id="home-dataset-title">Loading atlas…</h2></div><span>UMAP Preview</span></div>
-        <figure class="home-preview dataset-preview"><div class="hero-art" aria-hidden="true"><canvas id="overview"></canvas></div><figcaption id="home-preview-caption">Static UMAP · Cell clusters</figcaption></figure>
+        <div class="home-preview-header"><div><p class="eyebrow">SINGLE-CELL AND SINGLE-NUCLEUS RNA-SEQ</p><h2 id="home-dataset-title">FM SVZ Cell Atlas</h2></div><span>UMAP Preview</span></div>
+        <figure class="home-preview dataset-preview"><div class="hero-art"><img class="home-preview-image" src="./fm-svz-preview.png" alt="FM SVZ UMAP colored by cell type"></div><figcaption>Cell types</figcaption></figure>
         <dl class="home-stats" aria-label="Atlas overview">
-          <div><dt id="home-cell-label">Source cell count</dt><dd id="home-cells">—</dd></div>
-          <div><dt>Cell clusters</dt><dd id="home-groups">—</dd></div>
-          <div id="home-stage-stat"><dt id="home-stage-label">Secondary annotation</dt><dd id="home-stages">—</dd></div>
-          <div><dt>Queryable genes</dt><dd id="home-genes">—</dd></div>
+          <div><dt>Cells and nuclei</dt><dd>45,627</dd></div>
+          <div><dt>Cell types</dt><dd>32</dd></div>
         </dl>
-        <p class="home-data-status" id="home-data-status">Loading atlas details…</p>
+        <p><a href="./viewer.html?atlas=fm-svz">Open FM SVZ Data Viewer</a></p>
+      </section>
+      <section class="home-atlas-preview" aria-labelledby="home-spatial-title">
+        <div class="home-preview-header"><div><p class="eyebrow">VISIUM HD · 16 µm</p><h2 id="home-spatial-title">husvz6 Spatial Niches</h2></div><span>Section Preview</span></div>
+        <figure class="home-preview dataset-preview">
+          <div class="hero-art"><img class="home-preview-image" src="./husvz6-preview.png" alt="Spatial distribution of tissue niches in husvz6"></div>
+          <figcaption>Tissue niches</figcaption>
+        </figure>
+        <dl class="home-stats" aria-label="husvz6 section overview">
+          <div><dt>Spatial bins</dt><dd>60,780</dd></div><div><dt>Niche labels</dt><dd>13</dd></div>
+        </dl>
+        <p><a href="./spatial.html?section=husvz6">Open husvz6 Spatial Map</a></p>
       </section>
       </div>
+    </div>
   </main>
   <footer>Cortex Atlas · Single-Cell Atlas</footer>
 </body>

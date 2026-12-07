@@ -67,7 +67,6 @@ header .brand{display:inline-flex;align-items:center;gap:8px}header .brand span{
 
 .home-page main{max-width:none;padding:0 0 42px}
 .home-page .neuroscience-hero{display:flex;align-items:center;width:100%;min-height:clamp(345px,53vh,585px);padding:clamp(32px,6vw,105px);border-radius:0;background:linear-gradient(90deg,#09112674 10%,#09112615 67%),url("./neural-tissue-illustration.png") center 48%/cover no-repeat,#0b1429}
-.hero-image-credit{position:absolute;right:clamp(14px,4vw,70px);bottom:14px;color:#e3eaf9;background:#080e1cc7;padding:3px 8px;border-radius:4px;font-size:.72rem}
 .home-hero-content{max-width:740px}.home-page .hero h1.svz-title{font-size:clamp(38px,6vw,92px);letter-spacing:-.06em}.home-page .hero .intro{font-size:clamp(15px,1.5vw,22px);max-width:450px;margin:0}
 .home-dashboard{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:clamp(18px,3vw,44px);padding:24px clamp(18px,5vw,90px) 0}
 .home-dashboard .home-explore,.home-atlas-preview{margin:0}.home-dashboard .home-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -83,6 +82,12 @@ header .brand{display:inline-flex;align-items:center;gap:8px}header .brand span{
 .home-atlas-preview .dataset-preview{width:100%;margin:0}.home-atlas-preview .hero-art{height:clamp(160px,17vw,310px)}.home-atlas-preview .home-stats{margin:8px 0 6px;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));border-radius:5px}.home-atlas-preview .home-stats>div{padding:6px 8px}.home-atlas-preview .home-stats dd{font-size:clamp(16px,1.55vw,24px)}.home-atlas-preview .home-stats dt{font-size:.72rem}.home-atlas-preview .home-data-status{margin:6px 0 0;font-size:.76rem}
 @media(max-width:760px){.home-dashboard{grid-template-columns:1fr;padding-top:16px}.home-page .neuroscience-hero{min-height:315px;background-size:cover;background-position:center,56% center}.home-page .hero h1.svz-title{font-size:clamp(35px,8vw,60px)}}
 .home-page .hero h1.svz-title{max-width:13ch;letter-spacing:-.045em;text-wrap:balance}
+.home-page .home-dashboard{grid-template-columns:minmax(0,1fr)}
+.home-page .home-dashboard .home-grid{grid-template-columns:repeat(4,minmax(150px,1fr));overflow-x:auto;padding-bottom:4px}
+.home-previews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.home-preview-image{display:block;width:100%;height:100%;object-fit:contain}
+.home-atlas-preview>p:last-child{margin:10px 0 0}
+@media(max-width:680px){.home-previews{grid-template-columns:minmax(0,1fr)}}
 .home-atlas-preview .home-stats dt{overflow-wrap:anywhere}
 .viewer-page aside select{max-width:100%;text-overflow:ellipsis}
 .spatial-page .plot-pair{grid-template-columns:minmax(0,1fr)}
